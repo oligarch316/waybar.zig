@@ -1,0 +1,13 @@
+.{
+    .name = .waybar,
+    .version = "0.0.0",
+    .fingerprint = 0x9c3e788934e6d020, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .paths = .{ "build.zig", "build.zig.zon", "src" },
+    .dependencies = .{
+        .cffi = .{
+            .url = "git+https://github.com/Alexays/Waybar?ref=0.16.0#1b6b8026a20a1c12a0a97c3c017631c0324b9991",
+            .hash = "N-V-__8AANERJADERjAqs8ja7JhJ8K6rYnG3s4r4ITSxdIQd",
+        },
+    },
+}
