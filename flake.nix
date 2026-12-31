@@ -11,7 +11,7 @@
     {
       devShells.${system}.default = pkgs.mkShell {
         inputsFrom = [ pkgs.waybar ];
-        packages   = [ pkgs.waybar ];
+        packages   = [ pkgs.protobuf pkgs.waybar ];
       };
     };
 }
